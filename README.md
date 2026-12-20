@@ -1,10 +1,10 @@
 # Anthropic Rattle 보안·건전성 방어 리뷰
 
-> **보고서 보기 / Read the Report:** [**한국어 (`REPORT.md`)**](./REPORT.md) · [**English (`REPORT_EN.md`)**](./REPORT_EN.md)
+> **보고서 보기 / Read the Report / 阅读报告:** [**한국어 (`REPORT.md`)**](./REPORT.md) · [**English (`REPORT_EN.md`)**](./REPORT_EN.md) · [**中文 (`REPORT_ZH.md`)**](./REPORT_ZH.md)
 
 Anthropic이 2026년 12월 17일 공개한 형식 검증 지향 언어 Rattle([`anthropics/rattle`](https://github.com/anthropics/rattle))의 **독립적·방어적·읽기 전용 보안 및 건전성 리뷰**입니다.
 
-전체 구조화된 분석 보고서는 [`REPORT.md`](./REPORT.md)(한국어) 및 [`REPORT_EN.md`](./REPORT_EN.md)(English)에서 확인할 수 있습니다.
+전체 구조화된 분석 보고서는 [`REPORT.md`](./REPORT.md)(한국어), [`REPORT_EN.md`](./REPORT_EN.md)(English), [`REPORT_ZH.md`](./REPORT_ZH.md)(中文)에서 확인할 수 있습니다.
 
 ## 주요 발견 요약
 
