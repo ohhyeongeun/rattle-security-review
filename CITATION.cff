@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or reference this review, please cite it as below."
+title: "Anthropic Rattle 보안·건전성 방어 리뷰 (Defensive Security Review of anthropics/rattle)"
+type: report
+authors:
+  - family-names: "Oh"
+    given-names: "Hyeon-Geun"
+    affiliation: "Cheongju University"
+    orcid: "https://orcid.org/0009-0007-6327-2520"
+date-released: 2026-12-20
+license: "CC-BY-4.0"
+repository-code: "https://github.com/ohhyeongeun/rattle-security-review"
+url: "https://github.com/ohhyeongeun/rattle-security-review"
+keywords:
+  - "rattle"
+  - "antt"
+  - "formal-verification"
+  - "security-review"
+  - "soundness"
+  - "trusted-computing-base"
+abstract: "Independent, read-only defensive security and soundness review of anthropics/rattle (commit 3237c149, released Dec 17, 2026), covering official disclosures, TCB boundaries, soundness records, compiler/runtime unsafe surfaces, supply-chain posture, and post-release issues."
